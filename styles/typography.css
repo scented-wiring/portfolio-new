@@ -1,0 +1,80 @@
+h1 {
+  font-size: 3rem;
+}
+
+html:not(.grayscale):not(.nineties) h1 span.subtitle {
+  background-image: linear-gradient(45deg, var(--highlight), #540060);
+  background-size: 100%;
+  background-repeat: repeat;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  -moz-background-clip: text;
+  -moz-text-fill-color: transparent;
+}
+
+html.grayscale h1 span.subtitle {
+  text-decoration: underline;
+  text-decoration-thickness: 10px;
+  text-underline-offset: 15px;
+}
+
+html.grayscale h1 {
+  margin-bottom: 40px;
+}
+
+html.nineties .wordart-cont {
+  font-family: Arial, sans-serif;
+  font-size: 4em;
+  font-weight: bold;
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html.nineties h1 span.subtitle {
+  font-family: Impact, sans-serif;
+  color: #24c0fd;
+  -webkit-text-stroke: 0.01em #0000aa;
+  filter: progid:DXImageTransform.Microsoft.Glow(Color=#0000aa,Strength=1);
+  text-shadow: 0.13em -0.13em 0px #0000aa;
+  letter-spacing: -0.05em;
+}
+
+h2 {
+  font-size: 2.2rem;
+}
+
+h3 {
+  font-size: 1.6rem;
+}
+
+h4 {
+  font-size: 1.4rem;
+  text-decoration: underline;
+}
+
+p,
+ul li {
+  font-size: 1.1rem;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0 0 1rem 0;
+}
+
+html:not(.grayscale):not(.nineties) h1,
+html:not(.grayscale):not(.nineties) h2,
+html:not(.grayscale):not(.nineties) h3,
+html:not(.grayscale):not(.nineties) h4 {
+  font-family: "Baumans", sans-serif;
+}
+
+html:not(.grayscale):not(.nineties) h1 {
+  line-height: 1.2;
+}
